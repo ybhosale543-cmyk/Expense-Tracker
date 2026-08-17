@@ -1,2 +1,2 @@
-# Expences_Tracker
+# Personal_Expences_Tracker
 python --version
